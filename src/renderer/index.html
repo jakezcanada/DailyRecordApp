@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daily Record Overlay</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main id="app" class="shell">
+      <header class="topbar">
+        <div class="drag-region">
+          <div class="title">Today</div>
+          <div id="status" class="status">Connecting</div>
+        </div>
+        <button id="settingsButton" class="icon-button" title="Settings" aria-label="Settings">...</button>
+        <button id="hideButton" class="icon-button" title="Hide" aria-label="Hide">x</button>
+      </header>
+
+      <section id="settingsPanel" class="settings" hidden>
+        <label class="control">
+          <span>Transparency</span>
+          <input id="opacityInput" type="range" min="35" max="100" value="78" />
+        </label>
+        <label class="toggle">
+          <input id="pinnedInput" type="checkbox" />
+          <span>Pinned above windows</span>
+        </label>
+        <section class="view-controls">
+          <div class="segment" aria-label="Grouping">
+            <button id="applicationMode" type="button" data-group-mode="application">Application</button>
+            <button id="categoryMode" type="button" data-group-mode="category">Category</button>
+          </div>
+          <div class="segment" aria-label="Graph type">
+            <button id="barsMode" type="button" data-graph-mode="bars">Bars</button>
+            <button id="sunburstMode" type="button" data-graph-mode="sunburst">Sunburst</button>
+          </div>
+        </section>
+      </section>
+
+      <section class="content">
+        <div id="activityList" class="activity-list"></div>
+      </section>
+    </main>
+    <script src="./renderer.js"></script>
+  </body>
+</html>

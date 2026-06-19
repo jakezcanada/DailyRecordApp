@@ -1,0 +1,13 @@
+{
+  "name": "daily-record-overlay",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Transparent system tray overlay for viewing today's local activity.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^42.4.1"
+  }
+}
